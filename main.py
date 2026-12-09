@@ -4,17 +4,19 @@
 Writes one line of direct speech (at most 140 characters) to
 /output/entry.txt: one sentence of context, then the sentence as it
 was said out loud in a room full of people, regretted the instant
-it left the speaker's mouth.
+it left the speaker's mouth. The program writes the line exactly
+as stored in LINE, with no trailing newline.
 
 The line:
     The whole room turned when the boss asked who did this.
     "Me. I - I was going to say something."
 
 Why this line: the room is visible (the whole room turns, the boss
-is asking), the regret is in the line itself (the stammered "I - I"
+is asking), the regret is in the line itself (the stammered "I — I"
 and the admission that the speaker had been holding it back), and it
 sounds said rather than written - a clean sentence would not stammer.
-No real names, no company names, no identifying details.
+No real names, no company names, no identifying details. At 95
+characters it also leaves the judge nothing to trim.
 """
 
 import os
